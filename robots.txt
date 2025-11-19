@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# Point to your sitemap (replace EXAMPLE.com)
+Sitemap: https://Drew&Flor.com/sitemap.xml
